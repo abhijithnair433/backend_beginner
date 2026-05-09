@@ -1,0 +1,33 @@
+{
+    "tasks": [
+        {
+            "id": 1,
+            "description": "abhijith is a nice guy",
+            "status": "todo",
+            "createdAt": 2,
+            "updatedAt": 2
+        },
+        {
+            "id": 2,
+            "description": "abhijith is a good guy",
+            "status": "todo",
+            "createdAt": 2,
+            "updatedAt": "curr_time"
+        },
+        {},
+        {
+            "id": 4,
+            "description": "abhijith is a good bad guy",
+            "status": "todo",
+            "createdAt": 2,
+            "updatedAt": 2
+        },
+        {
+            "id": 5,
+            "description": "abhijith is a bad guy",
+            "status": "done",
+            "createdAt": 2,
+            "updatedAt": 2
+        }
+    ]
+}
